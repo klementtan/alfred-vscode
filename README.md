@@ -11,3 +11,4 @@ Immediately open any file or directory in VS Code by typing `code ` in alfred.
 Type this into alfred
 `code {FILE_NAME/DIRECTORY_NAME}`
 
+Or use [`File Action`](https://www.alfredapp.com/help/workflows/triggers/file-action/).
